@@ -8,8 +8,6 @@ last_updated: 2026-07-05
 
 # Session Planner — How to Run
 
-Local-first agenda builder (SessionLab clone). Spec in [[Session-Planner/Spec|Spec]], vocabulary in [[Session-Planner/_CONTEXT|_CONTEXT]], decisions in [[Session-Planner/_DECISIONS|_DECISIONS]].
-
 ## Start
 
 Double-click **`Session Planner.command`**. It starts the server if needed and opens http://localhost:7345 in the browser. Safe to double-click again anytime — it reuses a running server.
